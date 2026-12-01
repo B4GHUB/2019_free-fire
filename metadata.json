@@ -1,0 +1,6 @@
+{
+  "name": "مرکز آموزش و ابزار اندروید و فری فایر",
+  "description": "راهنمای جامع نصب فری فایر، ز آرشیور و ویرچوال مستر اندروید به همراه فایل‌ها و آموزش‌های گام به گام",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
