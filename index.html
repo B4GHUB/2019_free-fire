@@ -3,16 +3,286 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>مرکز آموزش و ابزار اندروید و فری فایر</title>
-    <meta name="description" content="راهنمای جامع نصب فری فایر، ز آرشیور و ویرچوال مستر اندروید به همراه فایل‌ها و آموزش‌های گام به گام" />
-    <meta property="og:title" content="مرکز آموزش و ابزار اندروید و فری فایر" />
-    <meta property="og:description" content="راهنمای جامع نصب فری فایر، ز آرشیور و ویرچوال مستر اندروید به همراه فایل‌ها و آموزش‌های گام به گام" />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
+    <title>مرکز آموزش و ابزار اندروید و فری‌فایر (B4GHUB)</title>
+    <meta name="description" content="راهنمای جامع نصب فری‌فایر، ZArchiver و Virtual Master Android با لینک‌های مستقیم گوگل‌پلی و مدیافایر" />
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+      body {
+        font-family: 'Vazirmatn', sans-serif;
+      }
+    </style>
   </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body class="bg-slate-950 text-slate-100 min-h-screen selection:bg-orange-500 selection:text-white">
+    
+    <!-- Top Bar -->
+    <div class="bg-gradient-to-l from-orange-600 via-amber-600 to-yellow-600 text-white text-xs py-2 px-4 text-center font-medium shadow-sm">
+      <span>مخزن رسمی B4GHUB/2019_free-fire · لینک‌های مستقیم گوگل‌پلی و مدیافایر فعال است</span>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-50 backdrop-blur-xl bg-slate-950/90 border-b border-slate-800 px-4 lg:px-8 py-3.5">
+      <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-orange-600 to-amber-500 flex items-center justify-center shadow-lg shadow-orange-500/20 text-white font-bold text-lg">
+            🔥
+          </div>
+          <div>
+            <h1 class="text-base font-bold tracking-tight text-white">مرکز تخصصی اندروید و فری‌فایر</h1>
+            <p class="text-[11px] text-slate-400">ZArchiver · Virtual Master · B4GHUB</p>
+          </div>
+        </div>
+
+        <nav class="hidden md:flex items-center gap-1 bg-slate-900/80 p-1.5 rounded-xl border border-slate-800">
+          <button onclick="switchTab('home')" id="nav-home" class="px-4 py-2 text-xs font-medium rounded-lg transition-all bg-orange-600 text-white shadow">صفحه اصلی</button>
+          <button onclick="switchTab('zarchiver')" id="nav-zarchiver" class="px-4 py-2 text-xs font-medium rounded-lg transition-all text-slate-400 hover:text-white">۱. ZArchiver</button>
+          <button onclick="switchTab('virtualmaster')" id="nav-virtualmaster" class="px-4 py-2 text-xs font-medium rounded-lg transition-all text-slate-400 hover:text-white">۲. Virtual Master</button>
+          <button onclick="switchTab('freefire')" id="nav-freefire" class="px-4 py-2 text-xs font-medium rounded-lg transition-all text-slate-400 hover:text-white">۳. فری‌فایر (B4GHUB)</button>
+          <button onclick="switchTab('tutorial')" id="nav-tutorial" class="px-4 py-2 text-xs font-medium rounded-lg transition-all text-slate-400 hover:text-white">آموزش نصب</button>
+        </nav>
+
+        <div>
+          <a href="https://www.mediafire.com/file/wqby4fya50suyqf/B4GHUB.zip/file" target="_blank" class="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-500 hover:to-amber-500 text-white text-xs font-semibold rounded-xl shadow-lg transition-all">
+            <span>دانلود مدیافایر</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-7xl mx-auto px-4 lg:px-8 py-8">
+      
+      <!-- TAB: HOME -->
+      <section id="tab-home" class="space-y-12">
+        <div class="relative rounded-3xl overflow-hidden border border-slate-800 bg-gradient-to-br from-slate-900 via-slate-900/90 to-slate-950 p-6 md:p-12 shadow-2xl">
+          <div class="relative z-10 max-w-3xl space-y-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-500/10 border border-orange-500/20 text-orange-400 text-xs font-semibold">
+              <span>گیت‌هاب B4GHUB/2019_free-fire</span>
+            </div>
+            
+            <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">
+              راهنمای جامع نصب <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-amber-400">فری‌فایر و ابزارهای اندروید</span>
+            </h2>
+            
+            <p class="text-slate-300 text-sm md:text-base leading-relaxed">
+              تمامی برنامه‌های درخواستی شامل <strong class="text-white">ZArchiver</strong> و <strong class="text-white">Virtual Master</strong> با لینک مستقیم گوگل‌پلی و فایل فشرده <strong class="text-white">B4GHUB.zip</strong> از مدیافایر آماده دانلود است.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-4">
+              <button onclick="switchTab('tutorial')" class="px-6 py-3 bg-orange-600 hover:bg-orange-500 text-white text-sm font-semibold rounded-2xl shadow-xl transition-all">
+                مشاهده آموزش جامع نصب
+              </button>
+              <a href="https://www.mediafire.com/file/wqby4fya50suyqf/B4GHUB.zip/file" target="_blank" class="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold rounded-2xl border border-slate-700 transition-all">
+                لینک مستقیم مدیافایر (B4GHUB.zip)
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Card 1 -->
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-orange-500/50 transition-all">
+            <div class="space-y-4">
+              <div class="w-12 h-12 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 text-xl font-bold">📂</div>
+              <h4 class="text-lg font-bold text-white">1. ZArchiver (مدیر فایل)</h4>
+              <p class="text-slate-400 text-xs leading-relaxed">استخراج فایل‌های فشرده و انتقال دیتای OBB بازی.</p>
+            </div>
+            <div class="pt-6">
+              <a href="https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver" target="_blank" class="w-full py-2.5 bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold rounded-xl flex items-center justify-center gap-2">
+                <span>نصب مستقیم از گوگل‌پلی</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-orange-500/50 transition-all">
+            <div class="space-y-4">
+              <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 text-xl font-bold">📱</div>
+              <h4 class="text-lg font-bold text-white">2. Virtual Master Android</h4>
+              <p class="text-slate-400 text-xs leading-relaxed">ماشین مجازی اندروید برای اجرای امن بازی‌ها.</p>
+            </div>
+            <div class="pt-6">
+              <a href="https://play.google.com/store/search?q=Virtual+Master+Android&c=apps" target="_blank" class="w-full py-2.5 bg-amber-600 hover:bg-amber-500 text-white text-xs font-semibold rounded-xl flex items-center justify-center gap-2">
+                <span>جستجو و نصب از گوگل‌پلی</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-orange-500/50 transition-all">
+            <div class="space-y-4">
+              <div class="w-12 h-12 rounded-xl bg-red-500/10 border border-red-500/20 flex items-center justify-center text-red-400 text-xl font-bold">🔥</div>
+              <h4 class="text-lg font-bold text-white">3. فایل فری‌فایر B4GHUB</h4>
+              <p class="text-slate-400 text-xs leading-relaxed">فایل فشرده تخصصی فری‌فایر در مدیافایر.</p>
+            </div>
+            <div class="pt-6">
+              <a href="https://www.mediafire.com/file/wqby4fya50suyqf/B4GHUB.zip/file" target="_blank" class="w-full py-2.5 bg-red-600 hover:bg-red-500 text-white text-xs font-semibold rounded-xl flex items-center justify-center gap-2">
+                <span>دانلود مستقیم از مدیافایر</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB: ZARCHIVER -->
+      <section id="tab-zarchiver" class="space-y-8 hidden">
+        <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+          <div>
+            <span class="text-xs font-semibold text-blue-400">برنامه اول</span>
+            <h2 class="text-2xl font-bold text-white mt-1">مدیریت فایل ZArchiver</h2>
+          </div>
+          <a href="https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver" target="_blank" class="px-4 py-2 bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold rounded-xl flex items-center gap-2">
+            <span>نصب از گوگل‌پلی</span>
+          </a>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-4">
+          <p class="text-slate-300 text-sm leading-relaxed">
+            برنامه ZArchiver بهترین ابزار برای استخراج فایل‌های ZIP و RAR در اندروید است. برای نصب، روی دکمه زیر کلیک کنید:
+          </p>
+          <a href="https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold rounded-xl shadow">
+            <span>ورود به گوگل‌پلی (ZArchiver)</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- TAB: VIRTUAL MASTER -->
+      <section id="tab-virtualmaster" class="space-y-8 hidden">
+        <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+          <div>
+            <span class="text-xs font-semibold text-amber-400">برنامه دوم</span>
+            <h2 class="text-2xl font-bold text-white mt-1">ماشین مجازی Virtual Master</h2>
+          </div>
+          <a href="https://play.google.com/store/search?q=Virtual+Master+Android&c=apps" target="_blank" class="px-4 py-2 bg-amber-600 hover:bg-amber-500 text-white text-xs font-semibold rounded-xl flex items-center gap-2">
+            <span>نصب از گوگل‌پلی</span>
+          </a>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-4">
+          <p class="text-slate-300 text-sm leading-relaxed">
+            با Virtual Master می‌توانید محیط اندروید ایزوله برای اجرای بازی‌ها داشته باشید:
+          </p>
+          <a href="https://play.google.com/store/search?q=Virtual+Master+Android&c=apps" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 bg-amber-600 hover:bg-amber-500 text-white text-sm font-semibold rounded-xl shadow">
+            <span>ورود به گوگل‌پلی (Virtual Master)</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- TAB: FREE FIRE -->
+      <section id="tab-freefire" class="space-y-8 hidden">
+        <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+          <div>
+            <span class="text-xs font-semibold text-red-400">بخش سوم</span>
+            <h2 class="text-2xl font-bold text-white mt-1">فایل فری‌فایر B4GHUB.zip</h2>
+          </div>
+          <a href="https://www.mediafire.com/file/wqby4fya50suyqf/B4GHUB.zip/file" target="_blank" class="px-4 py-2 bg-red-600 hover:bg-red-500 text-white text-xs font-semibold rounded-xl flex items-center gap-2">
+            <span>دانلود مدیافایر</span>
+          </a>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-4">
+          <p class="text-slate-300 text-sm leading-relaxed">
+            فایل فشرده اختصاصی فری‌فایر را از مدیافایر دانلود کنید:
+          </p>
+          <a href="https://www.mediafire.com/file/wqby4fya50suyqf/B4GHUB.zip/file" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 bg-red-600 hover:bg-red-500 text-white text-sm font-semibold rounded-xl shadow">
+            <span>دانلود مستقیم مدیافایر (B4GHUB.zip)</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- TAB: TUTORIAL -->
+      <section id="tab-tutorial" class="space-y-8 hidden">
+        <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+          <div>
+            <span class="text-xs font-semibold text-emerald-400">آموزش گام‌به‌گام</span>
+            <h2 class="text-2xl font-bold text-white mt-1">راهنمای کامل نصب همراه با لینک‌های مستقیم</h2>
+          </div>
+        </div>
+
+        <div class="space-y-6">
+          <!-- Step 1 -->
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8 space-y-4 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-2 h-full bg-blue-500"></div>
+            <div class="flex items-center justify-between flex-wrap gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 font-bold text-sm">۰۱</div>
+                <div>
+                  <h3 class="text-lg font-bold text-white">نصب ZArchiver (مدیر فایل)</h3>
+                  <p class="text-xs text-slate-400">گام اول</p>
+                </div>
+              </div>
+              <a href="https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver" target="_blank" class="px-4 py-2 bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold rounded-xl flex items-center gap-2 shadow">
+                <span>نصب از گوگل‌پلی</span>
+              </a>
+            </div>
+            <p class="text-slate-300 text-sm leading-relaxed pr-13">
+              ابتدا از طریق دکمه بالا وارد گوگل‌پلی شده و ZArchiver را نصب کنید تا برای استخراج فایل‌ها آماده باشید.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8 space-y-4 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-2 h-full bg-amber-500"></div>
+            <div class="flex items-center justify-between flex-wrap gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 font-bold text-sm">۰۲</div>
+                <div>
+                  <h3 class="text-lg font-bold text-white">نصب Virtual Master (ماشین مجازی)</h3>
+                  <p class="text-xs text-slate-400">گام دوم</p>
+                </div>
+              </div>
+              <a href="https://play.google.com/store/search?q=Virtual+Master+Android&c=apps" target="_blank" class="px-4 py-2 bg-amber-600 hover:bg-amber-500 text-white text-xs font-semibold rounded-xl flex items-center gap-2 shadow">
+                <span>نصب از گوگل‌پلی</span>
+              </a>
+            </div>
+            <p class="text-slate-300 text-sm leading-relaxed pr-13">
+              سپس Virtual Master را از گوگل‌پلی نصب کنید تا محیط ایزوله اندروید داشته باشید.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8 space-y-4 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-2 h-full bg-red-500"></div>
+            <div class="flex items-center justify-between flex-wrap gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-red-500/10 border border-red-500/20 flex items-center justify-center text-red-400 font-bold text-sm">۰۳</div>
+                <div>
+                  <h3 class="text-lg font-bold text-white">دانلود فایل B4GHUB.zip از مدیافایر</h3>
+                  <p class="text-xs text-slate-400">گام سوم</p>
+                </div>
+              </div>
+              <a href="https://www.mediafire.com/file/wqby4fya50suyqf/B4GHUB.zip/file" target="_blank" class="px-4 py-2 bg-red-600 hover:bg-red-500 text-white text-xs font-semibold rounded-xl flex items-center gap-2 shadow">
+                <span>دانلود مدیافایر</span>
+              </a>
+            </div>
+            <p class="text-slate-300 text-sm leading-relaxed pr-13">
+              فایل فشرده فری‌فایر را از مدیافایر دانلود کرده و با ZArchiver استخراج نمایید.
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800 bg-slate-950 mt-20 py-8 px-4 text-center text-xs text-slate-500">
+      <p>مرکز تخصصی اندروید و فری‌فایر · تمامی لینک‌های گوگل‌پلی و مدیافایر فعال است.</p>
+    </footer>
+
+    <!-- Tab Switching Script -->
+    <script>
+      function switchTab(tabName) {
+        ['home', 'zarchiver', 'virtualmaster', 'freefire', 'tutorial'].forEach(t => {
+          const el = document.getElementById('tab-' + t);
+          const btn = document.getElementById('nav-' + t);
+          if (el) el.classList.add('hidden');
+          if (btn) btn.className = "px-4 py-2 text-xs font-medium rounded-lg transition-all text-slate-400 hover:text-white";
+        });
+        
+        const activeEl = document.getElementById('tab-' + tabName);
+        const activeBtn = document.getElementById('nav-' + tabName);
+        if (activeEl) activeEl.classList.remove('hidden');
+        if (activeBtn) activeBtn.className = "px-4 py-2 text-xs font-medium rounded-lg transition-all bg-orange-600 text-white shadow";
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    </script>
   </body>
 </html>
-
